@@ -4,6 +4,8 @@
 
 [![CI](https://github.com/ArturSkowronski/minipainter/actions/workflows/ci.yml/badge.svg)](https://github.com/ArturSkowronski/minipainter/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/minipainter.svg)](https://www.npmjs.com/package/minipainter)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-arturskowronski-minipainter-9787e0be/badge.svg)](https://www.tensorblock.co/mcp/servers/github-arturskowronski-minipainter-9787e0be)
+
 
 Site: [arturskowronski.github.io/minipainter](https://arturskowronski.github.io/minipainter/)
 
